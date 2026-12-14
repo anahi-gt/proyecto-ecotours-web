@@ -3,11 +3,99 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Desarrollo Web</title>
+    <title>Ecotours - Loreto Tours</title>
+    <style>
+        body { font-family: Georgia, serif; line-height: 1.6; margin: 0; color: #222; background: #f4f7f2; }
+        header { background: #1b4332; color: #fff; padding: 1.5rem 2rem; }
+        header h1 { margin: 0; }
+        header p { margin: .25rem 0 0; }
+        nav { background: #14301f; padding: .75rem 2rem; }
+        nav a { color: #fff; margin-right: 1.5rem; text-decoration: none; }
+        nav a:hover, nav a:focus { text-decoration: underline; }
+        .contenedor { display: flex; flex-wrap: wrap; gap: 2rem; max-width: 1100px; margin: 0 auto; padding: 2rem; }
+        main { flex: 3 1 560px; }
+        aside { flex: 1 1 220px; background: #dfeadf; padding: 1rem 1.25rem; align-self: flex-start; }
+        section { margin-bottom: 2.5rem; }
+        img, iframe { max-width: 100%; }
+        footer { background: #14301f; color: #fff; text-align: center; padding: 1rem; }
+    </style>
 </head>
 <body>
-    <h1>Ecotours</h1>
-    <h2>Agencia de ecoturismo en la Amazonía ecuatoriana cantón Loreto</h2>
-    <h3>Desarrollado por Anahi Jaela Grefa Tapuy</h3>
+
+    <header>
+        <h1>Ecotours - Loreto Tours</h1>
+        <p>Agencia de ecoturismo en la Amazonía ecuatoriana, cantón Loreto</p>
+    </header>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#quienes-somos">Quiénes Somos</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <div class="contenedor">
+        <main>
+
+            <section id="inicio">
+                <h2>Inicio</h2>
+                <p>Bienvenido a Loreto Tours, una agencia de ecoturismo del cantón Loreto, en la Amazonía ecuatoriana. Te invitamos a recorrer la selva, conocer sus ríos y cascadas, observar su fauna y compartir con las comunidades locales, cuidando siempre la naturaleza.</p>
+            </section>
+
+            <section id="quienes-somos">
+                <h2>Quiénes Somos</h2>
+                <p>Loreto Tours es un emprendimiento de ecoturismo creado en el cantón Loreto con el objetivo de dar a conocer la riqueza natural y cultural de la Amazonía ecuatoriana. Nació al observar que muchos visitantes pasan por la región sin conocer sus lugares más hermosos, y que las comunidades locales reciben pocos beneficios del turismo. Por eso diseñamos recorridos guiados por personas de la zona, que explican la flora, la fauna y las tradiciones del pueblo kichwa. Nuestros tours son de bajo impacto: trabajamos con grupos pequeños, no dejamos residuos en la selva y promovemos el respeto por el ambiente. Queremos que cada viajero viva una experiencia segura, auténtica y responsable, y que regrese a casa con una mayor conciencia sobre la importancia de proteger la selva amazónica.</p>
+                <p>En nuestros recorridos también podrás disfrutar de la gastronomía amazónica y probar maitos de tilapia, pollo criollo, mayones y muchos platos más. Además, hay una gran variedad de lugares turísticos por recorrer, donde cada visita es una oportunidad para descubrir la naturaleza, la cultura y los sabores de Loreto.</p>
+                <img src="imgfoto.jpg.jpeg" alt="Paisaje de la Amazonía en Loreto" width="800">
+            </section>
+
+            <section id="servicios">
+                <h2>Servicios</h2>
+                <article>
+                    <h3>Nuestros tours</h3>
+                    <ul>
+                        <li>Caminatas guiadas por senderos de selva</li>
+                        <li>Visita a cascadas y balnearios de río</li>
+                        <li>Observación de aves y fauna silvestre</li>
+                        <li>Experiencias culturales con comunidades kichwa</li>
+                        <li>Paseos en canoa por el río</li>
+                        <li>Paquetes de varios días con hospedaje y alimentación incluida</li>
+                    </ul>
+                </article>
+                <article>
+                    <h3>Conoce la Amazonía</h3>
+                    <iframe width="560" height="315" src="https://www.youtube.com/embed/x0v1NgJ0mxM?si=QJ02lRUSjGa_IJ-A" title="Loreto te espera en este feriado" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                    <p><a href="https://youtu.be/x0v1NgJ0mxM" target="_blank" rel="noopener">Ver el video en YouTube</a></p>
+                </article>
+            </section>
+
+            <section id="contacto">
+                <h2>Contacto</h2>
+                <p>Correo electrónico: <a href="mailto:anahigrefa03@gmail.com">anahigrefa03@gmail.com</a></p>
+                <p>Teléfono / WhatsApp: <a href="https://wa.me/593988537344" target="_blank" rel="noopener">0988537344</a></p>
+                <p>Dirección: Cantón Loreto, provincia de Orellana, Ecuador</p>
+                <p>Síguenos en:
+                    <a href="https://www.facebook.com/anahi.g03" target="_blank" rel="noopener">Facebook</a> |
+                    <a href="https://wa.me/593988537344" target="_blank" rel="noopener">WhatsApp</a>
+                </p>
+            </section>
+
+        </main>
+
+        <aside>
+            <h2>Información útil</h2>
+            <h3>Horarios de atención</h3>
+            <p>Lunes a sábado: 08:00 a 17:00<br>Domingos: con reserva previa</p>
+            <h3>Promoción</h3>
+            <p>10 % de descuento para grupos de 5 o más personas.</p>
+            <h3>Recomendación</h3>
+            <p>Lleva ropa ligera, repelente, botas de caucho y una capa para la lluvia.</p>
+        </aside>
+    </div>
+
+    <footer>
+        <p>Desarrollado por Anahi Jaela Grefa Tapuy | Desarrollo de Aplicaciones Web | 2026</p>
+    </footer>
+
 </body>
 </html>
